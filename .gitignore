@@ -1,0 +1,24 @@
+# Go backend
+backend/swif-backend
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+
+# Node / React
+dashboard/node_modules/
+dashboard/dist/
+dashboard/dist-ssr/
+dashboard/*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
