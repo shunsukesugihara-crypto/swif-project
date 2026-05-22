@@ -1,4 +1,4 @@
-# Swif.ai Shadow AI Guard
+#Shadow AI Guard
 
 A lightweight enterprise DLP (Data Loss Prevention) tool that stops employees from accidentally pasting sensitive company data — API keys, source code, credit card numbers — into consumer AI tools like ChatGPT or Claude.
 
